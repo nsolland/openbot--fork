@@ -40,7 +40,7 @@
     "clsx": "^2.1.1",
     "diff": "9.0.0",
     "embla-carousel-react": "^8.6.0",
-    "katex": "0.16.47",
+    "katex": "0.18.2",
     "motion": "^13.1.0",
     "prompt-area": "^0.6.3",
     "react": "^19.2.0",
@@ -64,7 +64,7 @@
     "@types/react": "^19.2.0",
     "@types/react-dom": "^19.2.0",
     "@vitejs/plugin-react": "^5.0.4",
-    "happy-dom": "^20.11.2",
+    "happy-dom": "^21.0.4",
     "msw": "2.15.0",
     "tailwindcss": "^4.3.3",
     "vite": "^7.1.12"
